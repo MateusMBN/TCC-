@@ -1,0 +1,79 @@
+:root {
+  --button-color: #b43e3e;
+  --bg-color: #fff6e2;
+}
+
+/* Container principal */
+.list {
+  width: 70%;
+  margin-left: max(4vw, 20px);
+  margin-top: 45px;
+  font-size: 16px;
+  color: color-mix(in srgb, var(--bg-color) 45%, black);
+}
+
+/* Título dinâmico */
+.list h2 {
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+/* Subtítulo quando não há pedidos */
+.list p {
+  font-size: 15px;
+  max-width: 480px;
+  line-height: 1.45;
+  color: color-mix(in srgb, var(--bg-color) 45%, black);
+}
+
+/* Tabela de pedidos */
+.product-table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  background-color: #fff9f1;
+}
+
+/* Cabeçalho da tabela */
+.product-table thead {
+  background-color: #fff9f1;
+}
+
+.product-table th {
+  padding: 12px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 500;
+  border-bottom: 1px solid #dcd0c3;
+  color: color-mix(in srgb, var(--bg-color) 30%, black);
+}
+
+/* Corpo da tabela */
+.product-table td {
+  padding: 12px;
+  font-size: 14px;
+  border-bottom: 1px solid #dcd0c3;
+}
+
+/* Linha com hover suave */
+.product-table tbody tr {
+  transition: background-color 0.25s ease;
+}
+
+.product-table tbody tr:hover {
+  background-color: #fff3e6;
+}
+
+/* Coluna de status (preparada pro futuro) */
+.product-table td:last-child {
+  font-weight: 500;
+  color: color-mix(in srgb, var(--bg-color) 35%, black);
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .product-table th:nth-child(3),
+  .product-table td:nth-child(3) {
+    display: none;
+  }
+}

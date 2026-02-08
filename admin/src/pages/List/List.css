@@ -1,0 +1,82 @@
+:root {
+  --button-color: #b43e3e;
+  --bg-color: #fff6e2;
+}
+
+.list{
+    width: 70%;
+    margin-left: max(4vw,20px);
+    margin-top: 45px;
+    font-size: 16px;
+    color: color-mix(in srgb, var(--bg-color) 45%, black);
+}
+
+.list h2{
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.product-table{
+    width: 100%;
+    border-collapse: collapse;
+    background-color:#fff9f1;
+}
+
+.product-table thead{
+    background-color: #fff9f1;
+}
+
+.product-table th,
+.product-table td{
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #dcd0c3;
+    font-size: 14px;
+}
+
+.product-table th{
+    font-weight: 500;
+    color: color-mix(in srgb, var(--bg-color) 30%, black);
+}
+
+.product-table tbody tr{
+    transition: background-color 0.3s ease;
+}
+
+
+
+.product-table img{
+    width: 60px;
+    height: 45px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* Mensagem quando não houver produtos */
+.list p{
+    margin-top: 20px;
+    font-size: 15px;
+    color: color-mix(in srgb, var(--bg-color) 45%, black);
+}
+
+
+.remove-btn{
+   width: 22px;
+  height: 22px;
+  color: color-mix(in srgb, var(--bg-color) 45%, black);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.remove-btn:hover {
+  filter: brightness(1.1);
+  transform:  scale(1.1);
+}
+
+/* Responsivo simples */
+@media (max-width: 768px){
+    .product-table th:nth-child(4),
+    .product-table td:nth-child(4){
+        display: none;
+    }
+}

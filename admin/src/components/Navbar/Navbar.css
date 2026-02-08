@@ -1,0 +1,23 @@
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 90px;
+    padding: 4px 70px 4px 70px;
+}
+.navbar .admin{
+    width: 130px;
+    cursor: pointer;
+    margin: 0 10px;
+   
+}
+
+.navbar .profile{
+    width: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    margin: 0 10px;
+    
+}
+
+ 
